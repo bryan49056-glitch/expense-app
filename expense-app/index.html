@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Expense App</title>
+    </head>
+    <body>
+
+        <h2>Expense Tracker</h2>
+
+        <input type="text" id="user"placeholder="Your name=">
+        <input type="date" id="date">
+        <input type="text" id="name"placeholder="Item name=">
+        <input type="number" id="amount" placeholder="Amount">
+        <input type="file" id="image">
+
+        <button onclick="addExpense()">Save</button>
+
+        <h3>Total: <span id="total">0</span>円</h3>
+        <h3>This Month Total: <span id="monthTotal">0</span>円</h3>
+
+        <ul id="list"></ul>
+
+        <script type="module" src="script.js"></script>
+    </body>
+</html>
